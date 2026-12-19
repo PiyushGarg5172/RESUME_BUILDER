@@ -2,12 +2,6 @@
 
 An intelligent, full-stack platform that transforms the way job seekers create resumes. By leveraging **Llama-3 via Groq**, this app provides near-instant data extraction and professional content enhancement.
 
-
-
-## 🌐 Live Demo
-Check out the deployed application here: 
-**[Resume Builder Live](https://resume-builder-nine-umber.vercel.app?_vercel_share=uJDHezBd5zEMjSqWP2zW2hwhmzdjK739)**
-
 ---
 
 ## ✨ Features
@@ -71,4 +65,4 @@ npm install
 npm run dev
 ```
 
-Developed with ❤️ by Kanishka Rani
+
